@@ -1,0 +1,26 @@
+    body{
+        background-color:#e6c619;
+    }
+
+    .cabecalho{
+        display: flex;
+    }
+
+    ul{
+        display: flex;
+    }
+
+    .persona{
+        display: flex;
+    }
+
+    .container{
+        display: flex;
+        border: solid 1px;
+        width: 400px;
+        height: 400px;
+        border-radius: 10px;
+    }
+
+
+    
